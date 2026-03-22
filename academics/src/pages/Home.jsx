@@ -22,7 +22,7 @@ const departments = [
   {
     title: "Department of MBA",
     description: "Develops managerial and leadership skills through active learning, industry exposure, and case studies.",
-    image: "https://images.unsplash.com/photo-1507679799987-c7377ec48696?auto=format&fit=crop&q=80&w=800",
+    image: "/images/mba_department.jpg",
     linkHref: "https://academics-tat.tekkzy.com/#"
   }
 ];

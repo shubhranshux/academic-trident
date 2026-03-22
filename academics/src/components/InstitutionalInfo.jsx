@@ -4,7 +4,7 @@ const infoData = [
   {
     title: "BPUT Regulation",
     description: "Access detailed information about BPUT regulations, academic guidelines, examination rules, and evaluation systems. This section ensures transparency and helps students stay informed about university policies, curriculum structure, and academic compliance requirements. The regulations provide a clear framework for academic progression, credit requirements, attendance norms, and examination procedures. Students can refer to this section for updated notifications, amendments, and official circulars issued by the university. It ensures clarity in grading patterns, result processing, and re-evaluation guidelines. Staying informed about BPUT regulations helps students maintain compliance and plan their academic journey effectively.",
-    image: "https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80&w=1000",
+    image: "/images/bput_regulation.jpg",
     linkHref: "https://academics-tat.tekkzy.com/bput",
     reverse: false,
     accent: "#E5AA3E"

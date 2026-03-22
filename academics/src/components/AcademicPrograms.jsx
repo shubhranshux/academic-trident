@@ -5,16 +5,19 @@ const programs = [
     title: "B.Tech in Computer Science and Engineering",
     image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600",
     badge: "4 Years",
+    link: "https://academics-tat.tekkzy.com/departments-of-engineering"
   },
   {
     title: "Master of Computer Applications (MCA)",
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=600",
     badge: "2 Years",
+    link: "https://academics-tat.tekkzy.com/department-of-mca"
   },
   {
     title: "Master of Business Administration (MBA)",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600",
+    image: "/images/mba_department.jpg",
     badge: "2 Years",
+    link: "https://academics-tat.tekkzy.com/#"
   }
 ];
 
@@ -69,11 +72,23 @@ export default function AcademicPrograms() {
                   {prog.badge}
                 </div>
               </div>
-              <div className="p-6 bg-[#283B91] flex-grow flex items-center relative">
+              <div className="p-6 bg-[#283B91] flex-grow flex flex-col justify-center items-start relative">
                 <div className="absolute top-0 left-6 w-12 h-[2px] bg-white/20" />
-                <h3 className="font-serif text-white font-bold text-xl leading-tight">
+                <h3 className="font-serif text-white font-bold text-xl leading-tight mb-4">
                   {prog.title}
                 </h3>
+                {prog.link && (
+                  <a 
+                    href={prog.link}
+                    className="mt-auto inline-flex items-center text-[13px] font-bold text-white uppercase tracking-wider hover:text-gray-300 transition-colors"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    Learn More
+                    <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                  </a>
+                )}
               </div>
             </div>
           ))}
